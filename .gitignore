@@ -1,0 +1,17 @@
+# Test and profiling output
+*.test
+*.out
+*.prof
+coverage.*
+
+# Workspace
+go.work
+go.work.sum
+
+# Local Claude settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
