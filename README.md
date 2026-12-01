@@ -8,7 +8,6 @@
 
 [![CI](https://github.com/AlanDavd/sema/actions/workflows/ci.yml/badge.svg)](https://github.com/AlanDavd/sema/actions/workflows/ci.yml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/AlanDavd/sema.svg)](https://pkg.go.dev/github.com/AlanDavd/sema)
-[![Go Report Card](https://goreportcard.com/badge/github.com/AlanDavd/sema)](https://goreportcard.com/report/github.com/AlanDavd/sema)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/AlanDavd/sema)](./go.mod)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](./LICENSE)
 
