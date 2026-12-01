@@ -1,15 +1,15 @@
 <!--
-  Badges below point at github.com/OWNER/sema — a placeholder. Before
-  publishing: find-and-replace OWNER/sema with the real GitHub path in
+  Badges below point at github.com/AlanDavd/sema — a placeholder. Before
+  publishing: find-and-replace AlanDavd/sema with the real GitHub path in
   this file, and rename the module in go.mod (and the "sema" import in
   httpsema/ and compare/) to match.
 -->
 # sema
 
-[![CI](https://github.com/OWNER/sema/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/sema/actions/workflows/ci.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/OWNER/sema.svg)](https://pkg.go.dev/github.com/OWNER/sema)
-[![Go Report Card](https://goreportcard.com/badge/github.com/OWNER/sema)](https://goreportcard.com/report/github.com/OWNER/sema)
-[![Go Version](https://img.shields.io/github/go-mod/go-version/OWNER/sema)](./go.mod)
+[![CI](https://github.com/AlanDavd/sema/actions/workflows/ci.yml/badge.svg)](https://github.com/AlanDavd/sema/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/AlanDavd/sema.svg)](https://pkg.go.dev/github.com/AlanDavd/sema)
+[![Go Report Card](https://goreportcard.com/badge/github.com/AlanDavd/sema)](https://goreportcard.com/report/github.com/AlanDavd/sema)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/AlanDavd/sema)](./go.mod)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](./LICENSE)
 
 A small, dependency-free Go module providing a **weighted, context-aware
@@ -62,7 +62,7 @@ that, semantic versioning applies and it won't.
 ## Install
 
 ```sh
-go get github.com/OWNER/sema
+go get github.com/AlanDavd/sema
 ```
 
 Requires Go 1.22 or later. The core package has zero non-stdlib
@@ -77,7 +77,7 @@ library.
 | [PRODUCT.md](./PRODUCT.md) | Problem statement, goals/non-goals, target users and use cases, functional requirements, milestones. |
 | [ARCHITECTURE.md](./ARCHITECTURE.md) | Technical design: package layout, the acquire/release algorithm, the hexagonal port/adapter split, the public API, non-functional requirements. |
 | [PERFORMANCE.md](./PERFORMANCE.md) | Measured benchmark results, including head-to-head numbers against `x/sync/semaphore`, and how to reproduce them. |
-| [pkg.go.dev](https://pkg.go.dev/github.com/OWNER/sema) | GoDoc reference for every exported symbol. |
+| [pkg.go.dev](https://pkg.go.dev/github.com/AlanDavd/sema) | GoDoc reference for every exported symbol. |
 
 ## Design in one paragraph
 

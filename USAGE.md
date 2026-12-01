@@ -7,7 +7,7 @@ Practical examples for `sema`. For *why* each piece exists, see
 ## Install
 
 ```sh
-go get github.com/OWNER/sema
+go get github.com/AlanDavd/sema
 ```
 
 ```go
